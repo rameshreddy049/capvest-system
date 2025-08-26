@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * CapVest Mutual Fund Core System Theme
+   * Professional corporate theme with dynamic blues and neutral tones
+   */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 11% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 11% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 15%;
+
+    /* CapVest Primary - Professional Blue */
+    --primary: 214 84% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    /* CapVest Secondary - Light Blue */
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 214 84% 56%;
+
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+
+    /* CapVest Accent - Success Green */
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 214 84% 56%;
+
+    --radius: 0.5rem;
+
+    /* CapVest Sidebar */
+    --sidebar-background: 214 32% 95%;
+    --sidebar-foreground: 210 11% 15%;
+    --sidebar-primary: 214 84% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 214 32% 91%;
+    --sidebar-accent-foreground: 214 84% 56%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 214 84% 56%;
+
+    /* CapVest Custom Colors */
+    --capvest-blue: 214 84% 56%;
+    --capvest-blue-dark: 214 84% 46%;
+    --capvest-blue-light: 214 32% 91%;
+    --capvest-green: 142 76% 36%;
+    --capvest-green-light: 142 76% 46%;
+    --capvest-gray: 220 8.9% 46.1%;
+    --capvest-gray-light: 220 14.3% 95.9%;
+
+    /* Status Colors */
+    --status-pending: 45 93% 47%;
+    --status-approved: 142 76% 36%;
+    --status-rejected: 0 84% 60%;
+    --status-draft: 220 8.9% 46.1%;
+    --status-processing: 214 84% 56%;
+  }
+
+  .dark {
+    --background: 210 11% 15%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 13% 18%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 13% 18%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 214 84% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 214 84% 56%;
+
+    --muted: 215 25% 27%;
+    --muted-foreground: 217.9 10.6% 64.9%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 214 84% 56%;
+
+    --sidebar-background: 220 13% 18%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 214 84% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 27%;
+    --sidebar-accent-foreground: 214 84% 56%;
+    --sidebar-border: 215 25% 27%;
+    --sidebar-ring: 214 84% 56%;
+
+    /* CapVest Dark Custom Colors */
+    --capvest-blue: 214 84% 56%;
+    --capvest-blue-dark: 214 84% 46%;
+    --capvest-blue-light: 214 32% 25%;
+    --capvest-green: 142 76% 36%;
+    --capvest-green-light: 142 76% 46%;
+    --capvest-gray: 217.9 10.6% 64.9%;
+    --capvest-gray-light: 215 25% 27%;
+
+    /* Dark Status Colors */
+    --status-pending: 45 93% 47%;
+    --status-approved: 142 76% 36%;
+    --status-rejected: 0 84% 60%;
+    --status-draft: 217.9 10.6% 64.9%;
+    --status-processing: 214 84% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
